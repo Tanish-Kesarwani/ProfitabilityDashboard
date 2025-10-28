@@ -1,0 +1,44 @@
+{
+  "total_orders": 200,
+  "total_profit": -212304.27000000002,
+  "avg_margin": -3.3996601571428573,
+  "loss_orders_pct": 75.0,
+  "avg_cost_per_km": 1.9943781636272684,
+  "top_loss_orders_sample": [
+    {
+      "order_id": "ORD000070",
+      "profit": -3320.33,
+      "carrier_name": "SpeedyLogistics",
+      "origin": "Pune",
+      "destination": "Mumbai"
+    },
+    {
+      "order_id": "ORD000025",
+      "profit": -2962.23,
+      "carrier_name": "QuickShip",
+      "origin": "Mumbai",
+      "destination": "Hyderabad"
+    },
+    {
+      "order_id": "ORD000113",
+      "profit": -2894.4700000000003,
+      "carrier_name": "SpeedyLogistics",
+      "origin": "Mumbai",
+      "destination": "Pune"
+    },
+    {
+      "order_id": "ORD000087",
+      "profit": -2888.11,
+      "carrier_name": "SpeedyLogistics",
+      "origin": "Chennai",
+      "destination": "Ahmedabad"
+    },
+    {
+      "order_id": "ORD000134",
+      "profit": -2807.67,
+      "carrier_name": "SpeedyLogistics",
+      "origin": "Bangalore",
+      "destination": "Chennai"
+    }
+  ]
+}

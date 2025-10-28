@@ -1,0 +1,18 @@
+{
+  "rows_in_orders": 200,
+  "rows_in_merged": 200,
+  "columns_in_merged": 38,
+  "loss_orders_pct": 75.0,
+  "profit_margin_quantiles": {
+    "0.01": -11.5805904,
+    "0.1": -7.725162285714285,
+    "0.5": -2.985047142857143,
+    "0.9": 1.0,
+    "0.99": 1.0
+  },
+  "notes": [
+    "Revenue from order_value_inr mapped to 'revenue'.",
+    "total_cost constructed from cost components.",
+    "Missing numeric values filled sensibly; categorical NAs \u2192 'Unknown'."
+  ]
+}

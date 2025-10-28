@@ -1,0 +1,8 @@
+{
+  "dataset": "data\\cleaned_profit_data_normalized.csv",
+  "trained_at": "2025-10-29T02:25:43.266957",
+  "roc_auc": 1.0,
+  "average_precision": 1.0,
+  "brier_score": 0.004514724773972256,
+  "total_test_loss": 49079.92999999999
+}

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+
+# Streamlit & cache
+.streamlit/
+cache/
+tmp/
+
+# Environment files
+.env
+.env.local
+*.env
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data backups (optional)
+data/*.zip
+data/*.bak
