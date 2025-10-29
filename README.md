@@ -109,3 +109,5 @@ Revenues were **rescaled uniformly (≈4×)** so that median margins align near 
 
 ---
 
+## 🧭 Demo Video
+https://drive.google.com/file/d/1mY-gRqfV7xyBdG3lJ2MtOVFv44o360dg/view?usp=sharing
